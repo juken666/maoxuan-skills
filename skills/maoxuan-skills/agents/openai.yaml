@@ -1,0 +1,4 @@
+interface:
+  display_name: "毛选skills"
+  short_description: "按篇目和版本精读毛选，核对原文出处，把调查与实践方法用于具体问题"
+  default_prompt: "用 $maoxuan-skills 对读《实践论》和《矛盾论》，说明两篇各能帮我回答什么问题。"
