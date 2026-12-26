@@ -2,7 +2,7 @@
 
 一个中文 Codex Skill。可以按卷查篇、对读不同编本，也可以从调查研究、矛盾分析和实践检验等方法中选一项，分析手头的具体问题。
 
-将 `skills/maoxuan-skills` 整个目录放入项目的 `.agents/skills/`，再在该项目的 Codex 会话中使用 `$maoxuan-skills`。没有 PDF 也能使用方法卡和篇目索引。核对原句时，请提供相应版本的 PDF 或页面。
+将 `skills/maoxuan-skills` 整个目录放入项目的 `.agents/skills/`，再在该项目的 Codex 会话中使用 `$maoxuan-skills`。没有 PDF 也能使用方法卡和篇目索引。查原文可打开[本索引对应的合订 PDF](sources/《毛泽东选集》（毛选1_7：原版五卷_静火_赤旗_草堂）.pdf)，在阅读器中输入索引标注的 PDF 页码。
 
 可以这样问：
 
